@@ -1,0 +1,26 @@
+.todo-widget {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 220px);
+    justify-content: center; /* center the columns */
+    gap: 1rem;
+    padding: 1rem;
+  }
+  
+  .todo-card {
+    background-color: #f0f8ff;
+    border: 2px solid #007acc;
+    border-radius: 10px;
+    padding: 1rem;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    font-weight: 500;
+    transition: transform 0.2s ease;
+    width: 220px; /* fixed width to make grid predictable */
+    text-align: center;
+  }
+  
+  .todo-card:hover {
+    transform: scale(1.03);
+  }
+  
+
+  
